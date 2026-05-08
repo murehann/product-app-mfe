@@ -1,0 +1,26 @@
+{
+  "name": "product-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev:host": "npm --prefix home- run dev",
+    "build:host": "npm --prefix home- run build",
+    "preview:host": "npm --prefix home- run preview",
+    "build:product": "npm --prefix product-detail run build",
+    "preview:product": "npm --prefix product-detail run preview",
+    "build:wishlist": "npm --prefix wishlists- run build",
+    "preview:wishlist": "npm --prefix wishlists- run preview",
+    "server": "npm --prefix backend run server",
+    "build:all": "npm run build:host && npm run build:product && npm run build:wishlist",
+    "preview:all": "concurrently \"npm run preview:host\" \"npm run preview:product\" \"npm run preview:wishlist\"",
+    "start:all": "concurrently \"npm run server\" \"npm run preview:host\" \"npm run preview:product\" \"npm run preview:wishlist\"",
+    "serve:all": "npm run build:all && npm run start:all"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

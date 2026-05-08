@@ -1,0 +1,17 @@
+{
+  "name": "backend_data",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    
+    "server": "json-server --watch products.json --port 3001 --static ./"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "json-server": "^1.0.0-beta.15"
+  }
+}
